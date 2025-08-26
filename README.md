@@ -157,16 +157,6 @@ flutter test --coverage
 
 Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICENSE) para detalhes.
 
-## 👨‍💻 Autor
-
-**Seu Nome** - [@seu-usuario](https://github.com/seu-usuario)
-
-## 🙏 Agradecimentos
-
-- [Flutter Team](https://flutter.dev/) pelo framework incrível
-- [Dart Team](https://dart.dev/) pela linguagem de programação
-- Comunidade Flutter por recursos e documentação
-
 ## 📞 Suporte
 
 Se você encontrar algum problema ou tiver sugestões, por favor:
